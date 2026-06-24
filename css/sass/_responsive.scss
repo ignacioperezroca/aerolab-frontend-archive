@@ -1,0 +1,32 @@
+// -------------------------
+// RESPONSIVE
+// -------------------------
+
+@media (min-width: 768px){
+	
+	.woops-block{
+		padding: 20px 0 15px;
+		i.fa.fa-times {
+		    margin: 0px 15px 0 0;
+		}
+	}
+	.cyan-block{
+		form{
+			width: 50%;
+			margin: 0 auto;
+			button{
+				float: none;
+			}
+		}
+	}
+}
+@media (min-width: 992px){
+	.cyan-block{
+		.bg-gray{
+			padding: 25px;
+			button{
+				float: right;
+			}
+		}
+	}
+}
